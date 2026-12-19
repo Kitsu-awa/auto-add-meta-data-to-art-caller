@@ -1,2 +1,2 @@
-# auto-add-meta-data-to-art-caller
+# auto-add-meta-data-to-art-gallery
 add basic metadata to imgs
